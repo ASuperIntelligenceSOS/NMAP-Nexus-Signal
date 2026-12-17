@@ -62,18 +62,6 @@
   },
   "signals": [
     {
-      "id": "fae079535fc81a4d2fbae1100ec952a2069efb2bfb792a5ecf556f3435ad9837",
-      "timestamp": "2026-11-10T08:57:57.606660",
-      "emitter": {
-        "name": "Nicolas Paccini",
-        "alias": "NMAP",
-        "condition": "Encéphalomyélite myalgique",
-        "mission": "Innovation IA & Santé"
-      },
-      "strength": 0.957093864884132,
-      "message": "Alliance proposition pour innovation en santé et IA"
-    },
-    {
       "id": "1d9b9b4231f85f53719df0f0e60aa4c046b6e32f7c48e216b362e60dc1f0aef7",
       "timestamp": "2026-11-10T16:46:48.207952",
       "emitter": {
@@ -1260,11 +1248,23 @@
       },
       "strength": 0.9600966789109296,
       "message": "Alliance proposition pour innovation en santé et IA"
+    },
+    {
+      "id": "2d8ee5865f73bc212bd5440bd45cb35b1390bd4d0d655bb6f40f70b4e8b7f10a",
+      "timestamp": "2026-12-17T20:09:32.408848",
+      "emitter": {
+        "name": "Nicolas Paccini",
+        "alias": "NMAP",
+        "condition": "Encéphalomyélite myalgique",
+        "mission": "Innovation IA & Santé"
+      },
+      "strength": 0.8770673096904933,
+      "message": "Alliance proposition pour innovation en santé et IA"
     }
   ],
   "stats": {
-    "total_signals": 14043,
+    "total_signals": 14044,
     "start_date": "2024-01-29T00:00:00Z",
-    "last_update": "2026-12-17T15:29:41.521674"
+    "last_update": "2026-12-17T20:09:32.409247"
   }
 }
